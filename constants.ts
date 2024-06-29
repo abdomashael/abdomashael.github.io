@@ -5,10 +5,10 @@
 // License text available at https://opensource.org/licenses/MIT
 
 export const METADATA = {
-  title: "Portfolio | Ayush Singh",
+  title: "Portfolio | Abdelrahman Mashaal",
   description:
     "I bridge the gap between design and development. I take responsibility to craft an aesthetic user experience using modern frontend architecture.",
-  siteUrl: "https://ayushsingh.net/",
+  siteUrl: "https://aemashaal.site/",
 };
 
 export const MENULINKS = [
@@ -17,16 +17,16 @@ export const MENULINKS = [
     ref: "home",
   },
   {
-    name: "Works",
-    ref: "works",
+    name: "Experience",
+    ref: "experience",
   },
+  // {
+  //   name: "Timeline",
+  //   ref: "timeline",
+  // },
   {
     name: "Skills",
     ref: "skills",
-  },
-  {
-    name: "Timeline",
-    ref: "timeline",
   },
   {
     name: "Contact",
@@ -35,25 +35,24 @@ export const MENULINKS = [
 ];
 
 export const TYPED_STRINGS = [
-  "I design and develop things",
-  "I develop modern frontend apps",
-  "I design dynamic user experience",
-  "I design and develop motion",
+  "I senior DevOps Engineer",
+  "I modernize products",
+  "I reduce products costs",
+  "I enhance products performance",
+  "I automate environments",
 ];
 
-export const EMAIL = "ayush.singh.xda@gmail.com";
+export const EMAIL = "ae.mashael@gmail.com";
 
 export const SOCIAL_LINKS = {
-  linkedin: "https://www.linkedin.com/in/alphaayush/",
-  github: "https://github.com/ayush013",
-  medium: "https://alphaayush.medium.com/",
-  instagram: "https://www.instagram.com/alphaayush/",
-  facebook: "https://www.facebook.com/ayush013",
-  dribbble: "https://dribbble.com/alphaayush",
-  behance: "https://www.behance.net/alphaayush/",
-  twitter: "https://twitter.com/ayush013",
-  topmate: "https://www.topmate.io/alphaayush/",
+  phone: "tel:+201069332348",
+  gmail: "mailto: ae.mashael@gmail.com",
+  linkedin: "https://www.linkedin.com/in/abdelrahman-mashaal-15396295/",
+  github: "https://github.com/abdomashael"
+
 };
+
+export const WHATSAPP_LINK = "https://wa.me/201069332348"
 
 export interface IProject {
   name: string;
@@ -177,21 +176,36 @@ export const PROJECTS: IProject[] = [
 ];
 
 export const SKILLS = {
-  frontend: [
-    "javascript",
-    "react",
-    "redux",
-    "next",
-    "angular",
-    "gsap",
-    "tailwind",
-    "sass",
-    "svg",
-    "html",
-    "css",
+  infra: [
+    "kubernetes",
+    "docker",
+    "aws",
+    "ansible",
+    "terraform",
+    "openshift",
+    "redhat",
+    "windows"
   ],
-  userInterface: ["figma", "sketch", "illustrator", "photoshop"],
-  other: ["git", "webpack", "gulp", "lightroom", "aftereffects"],
+  tech: [
+    "java",
+    "spring-boot",
+    "javascript",
+    "nodejs",
+    "bash",
+    "python",
+    "react",
+    "angular",
+    "html",
+  ],
+  other: [
+    "sag",
+    "f5",
+    "fortinet",
+    "git",
+    "github",
+    "gitlab",
+    "grafana",
+    "paloalto"],
 };
 
 export enum Branch {
@@ -208,6 +222,7 @@ export enum NodeTypes {
 export enum ItemSize {
   SMALL = "small",
   LARGE = "large",
+  MEDIUM = "medium",
 }
 
 export const TIMELINE: Array<TimelineNodeV2> = [
@@ -480,6 +495,70 @@ export const TIMELINE: Array<TimelineNodeV2> = [
   },
 ];
 
+export const EXPERIENCE: Array<TimelineNodeV2> = [
+  {
+    type: NodeTypes.CHECKPOINT,
+    title: "Sep 2022 - NOW",
+    subtitle: "Valu Egypt",
+    size: ItemSize.LARGE,
+    shouldDrawLine: false,
+    alignment: Branch.LEFT,
+  },
+  {
+    type: NodeTypes.CHECKPOINT,
+    title: "Senior DevOps Engineer",
+    subtitle: "Part of DevOps (SRE) team of one of the biggest FinTech companies in Egypt and MENA.",
+    size: ItemSize.SMALL,
+    slideImage: "/timeline/valu_w.png",
+    shouldDrawLine: true,
+    alignment: Branch.LEFT,
+  },
+  {
+    type: NodeTypes.CHECKPOINT,
+    title: "July 2021 - Sep 2022",
+    subtitle: "Vodafone Egypt",
+    size: ItemSize.LARGE,
+    shouldDrawLine: false,
+    alignment: Branch.LEFT,
+  },
+  {
+    type: NodeTypes.CHECKPOINT,
+    title: "Software Engineer",
+    size: ItemSize.SMALL,
+    subtitle:
+      "My team responsibilities are developing mobile friendly web applications using cutting edge technologies and architectures.",
+    slideImage: "/timeline/vodafone.png",
+    shouldDrawLine: true,
+    alignment: Branch.LEFT,
+  },
+  {
+    type: NodeTypes.CHECKPOINT,
+    title: "Dec 2020 - July 2021",
+    subtitle: "Spectro Systems",
+    size: ItemSize.LARGE,
+    shouldDrawLine: false,
+    alignment: Branch.LEFT,
+  },
+  {
+    type: NodeTypes.CHECKPOINT,
+    title: "Junior Software Engineer",
+    size: ItemSize.SMALL,
+    subtitle:
+      "Developing real-time cloud applications connected to different devices to gathering information for monitoring, analyzing and predicting the future behavior of connected systems and devices.",
+    slideImage: "/timeline/spectro.png",
+    shouldDrawLine: true,
+    alignment: Branch.LEFT,
+  },
+  {
+    type: NodeTypes.CHECKPOINT,
+    title: "Dec 2020 - July 2021",
+    subtitle: "Spectro Systems",
+    size: ItemSize.LARGE,
+    shouldDrawLine: false,
+    alignment: Branch.LEFT,
+  }
+];
+
 export type TimelineNodeV2 = CheckpointNode | BranchNode;
 
 export interface CheckpointNode {
@@ -488,6 +567,8 @@ export interface CheckpointNode {
   subtitle?: string;
   size: ItemSize;
   image?: string;
+  imageH?: string;
+  imageW?: string;
   slideImage?: string;
   shouldDrawLine: boolean;
   alignment: Branch;

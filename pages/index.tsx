@@ -24,6 +24,7 @@ import Footer from "@/components/common/footer";
 import TimelineSection from "@/components/home/timeline";
 import Scripts from "@/components/common/scripts";
 import AboutSection from "@/components/home/about";
+import ExperienceSection from "@/components/home/experience";
 
 const DEBOUNCE_TIME = 100;
 
@@ -64,9 +65,7 @@ export default function Home() {
       window.removeEventListener("resize", debouncedDimensionCalculator);
   }, [timer]);
 
-  const renderBackdrop = (): React.ReactNode => (
-    <div className="fixed top-0 left-0 h-screen w-screen bg-gray-900 -z-1"></div>
-  );
+
 
   return (
     <>
@@ -78,17 +77,17 @@ export default function Home() {
         <ProgressIndicator />
         <Cursor isDesktop={isDesktop} />
         <main className="flex-col flex">
-          {renderBackdrop()}
           <HeroSection />
           <AboutSection />
-          <ProjectsSection isDesktop={isDesktop} />
-          <QuoteSection />
+          <ExperienceSection isDesktop={isDesktop} />
+          {/* <TimelineSection isDesktop={isDesktop} /> */}
+          {/* <ProjectsSection isDesktop={isDesktop} /> */}
+          {/* <QuoteSection /> */}
           <SkillsSection />
-          <TimelineSection isDesktop={isDesktop} />
           <CollaborationSection />
           <Footer />
         </main>
-        <Scripts />
+        {/* <Scripts /> */}
       </Layout>
     </>
   );

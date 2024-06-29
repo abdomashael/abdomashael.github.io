@@ -69,16 +69,15 @@ const AboutSection = () => {
           willChange ? "will-change-opacity" : ""
         }`}
       >
-        I am a passionate UI Engineer who bridges the gap between development
-        and design.{" "}
+        I am a passionate Senior DevOps Engineer who bridges the gap between the developer
+        and their products.{" "}
       </span>
       <span
         className={`about-2 leading-tight ${
           willChange ? "will-change-opacity" : ""
         }`}
       >
-        I take responsibility to craft a good user experience using modern
-        frontend architecture.
+        I take responsibility to make your products up and running 24/7 with nearly .0001% of issues.
       </span>
     </h1>
   );

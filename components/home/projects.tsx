@@ -146,7 +146,7 @@ const ProjectsSection = ({ isDesktop }: IDesktop) => {
       ></ProjectTile>
     ));
 
-  const { ref: projectsSectionRef } = MENULINKS[1];
+  const { ref: projectsSectionRef } = MENULINKS[2];
 
   return (
     <section
