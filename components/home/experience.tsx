@@ -156,7 +156,7 @@ const ExperienceSection = ({ isDesktop }: IDesktop) => {
     y: number,
     isDiverged: boolean
   ) => {
-    const { title, subtitle, desc, size, image, imageW, imageH } = experienceNode;
+    const { title, subtitle, size, image, imageW, imageH } = experienceNode;
 
     const offset = isDiverged ? rightBranchX : 10;
     const foreignObjectX = dotSize / 2 + 10 + offset;
@@ -170,12 +170,10 @@ const ExperienceSection = ({ isDesktop }: IDesktop) => {
     const subtitleString = subtitle
       ? `<p class='text-xl mt-2 text-gray-200 font-medium tracking-wide'>${subtitle}</p>`
       : "";
-    const descString = desc
-      ? `<p class='text-xl mt-2 text-gray-200 font-medium tracking-wide'>${desc}</p>`
-      : "";
+  
 
     return `<foreignObject x=${foreignObjectX} y=${foreignObjectY} width=${foreignObjectWidth} 
-        height=${separation}>${logoString}<p class='${titleSizeClass}'>${title}</p>${subtitleString}${descString}</foreignObject>`;
+        height=${separation}>${logoString}<p class='${titleSizeClass}'>${title}</p>${subtitleString}</foreignObject>`;
   };
 
   const drawLine = (
